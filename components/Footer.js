@@ -1,0 +1,56 @@
+const links = [
+  { href: "#", label: "Privacy" },
+  { href: "#", label: "Press" },
+  { href: "#", label: "Contact" },
+];
+
+export default function Footer() {
+  return (
+    <footer
+      style={{
+        padding: "48px 7vw",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "space-between",
+        borderTop: "2px solid var(--cream-200)",
+        flexWrap: "wrap",
+        gap: 16,
+      }}
+    >
+      <div
+        style={{
+          fontFamily: "var(--font-display)",
+          color: "var(--coral-500)",
+          fontSize: 30,
+        }}
+      >
+        Klik
+      </div>
+      <div
+        style={{ color: "var(--ink-500)", fontSize: 15, fontWeight: 600 }}
+      >
+        Tangible Media for the Digital Generation
+      </div>
+      <div
+        style={{
+          display: "flex",
+          gap: 22,
+          color: "var(--ink-500)",
+          fontSize: 15,
+          fontWeight: 700,
+        }}
+      >
+        {links.map((l) => (
+          <a
+            key={l.label}
+            className="navlink"
+            href={l.href}
+            style={{ color: "var(--ink-500)" }}
+          >
+            {l.label}
+          </a>
+        ))}
+      </div>
+    </footer>
+  );
+}
