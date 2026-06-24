@@ -1,7 +1,5 @@
 const links = [
-  { href: "#", label: "Privacy" },
-  { href: "#", label: "Press" },
-  { href: "#", label: "Contact" },
+  { href: "mailto:awnit@stanford.edu", label: "Contact" },
 ];
 
 export default function Footer() {
@@ -19,6 +17,7 @@ export default function Footer() {
     >
       <div
         style={{
+          flex: 1,
           fontFamily: "var(--font-display)",
           color: "var(--coral-500)",
           fontSize: 30,
@@ -27,13 +26,21 @@ export default function Footer() {
         Klik
       </div>
       <div
-        style={{ color: "var(--ink-500)", fontSize: 15, fontWeight: 600 }}
+        style={{
+          flex: 1,
+          textAlign: "center",
+          color: "var(--ink-500)",
+          fontSize: 15,
+          fontWeight: 600,
+        }}
       >
         Tangible Media for the Digital Generation
       </div>
       <div
         style={{
+          flex: 1,
           display: "flex",
+          justifyContent: "flex-end",
           gap: 22,
           color: "var(--ink-500)",
           fontSize: 15,
