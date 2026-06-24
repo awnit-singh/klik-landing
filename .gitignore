@@ -3,3 +3,7 @@
 /out
 *.log
 .DS_Store
+
+# env files (keep secrets like RESEND_API_KEY out of git)
+.env
+.env*.local
