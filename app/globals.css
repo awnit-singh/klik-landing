@@ -100,6 +100,26 @@ body {
   box-shadow: 0 14px 30px rgba(46, 61, 68, 0.12);
 }
 
+/* ---- Form inputs (contact page) ---- */
+.kf-input {
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: 16px;
+  color: var(--ink-900);
+  background: var(--white);
+  border: 2px solid var(--cream-200);
+  border-radius: var(--radius-md);
+  padding: 13px 16px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.kf-input::placeholder { color: var(--ink-500); opacity: 0.7; }
+.kf-input:focus {
+  border-color: var(--coral-500);
+  box-shadow: 0 0 0 3px var(--coral-100);
+}
+.kf-input--error { border-color: var(--coral-600); }
+
 @media (prefers-reduced-motion: reduce) {
   .reveal,
   [class*="blob"],

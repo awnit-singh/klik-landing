@@ -1,5 +1,7 @@
+import Link from "next/link";
+
 const links = [
-  { href: "mailto:awnit@stanford.edu", label: "Contact" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export default function Footer() {
@@ -48,14 +50,14 @@ export default function Footer() {
         }}
       >
         {links.map((l) => (
-          <a
+          <Link
             key={l.label}
             className="navlink"
             href={l.href}
             style={{ color: "var(--ink-500)" }}
           >
             {l.label}
-          </a>
+          </Link>
         ))}
       </div>
     </footer>
