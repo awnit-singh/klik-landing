@@ -2,7 +2,7 @@ import { Resend } from "resend";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-const TO_EMAIL = process.env.CONTACT_TO_EMAIL || "awnit@stanford.edu";
+const TO_EMAIL = process.env.CONTACT_TO_EMAIL || "awnit_singh@icloud.com";
 const FROM_EMAIL =
   process.env.CONTACT_FROM_EMAIL || "Klik Contact <onboarding@resend.dev>";
 
@@ -62,8 +62,8 @@ export async function POST(request) {
         <p style="margin: 4px 0;"><strong>Name:</strong> ${escapeHtml(name)}</p>
         <p style="margin: 4px 0;"><strong>Email:</strong> ${escapeHtml(email)}</p>
         <p style="margin: 16px 0 0; white-space: pre-wrap;"><strong>Message:</strong><br/>${escapeHtml(
-          message
-        )}</p>
+        message
+      )}</p>
       </div>`,
     });
 
